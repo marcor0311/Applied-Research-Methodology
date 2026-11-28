@@ -1,0 +1,4 @@
+Tasks/Task[[:space:]]3/Deliverables/Week[[:space:]]07[[:space:]]-[[:space:]]Reflecting[[:space:]]on[[:space:]]Research[[:space:]]Approaches.pdf filter=lfs diff=lfs merge=lfs -text
+Tasks/Task[[:space:]]2/Deliverables/Week[[:space:]]05[[:space:]]-[[:space:]]Reflecting[[:space:]]on[[:space:]]Writing[[:space:]]Research[[:space:]]Objectives.pdf filter=lfs diff=lfs merge=lfs -text
+
+*.pdf -text
