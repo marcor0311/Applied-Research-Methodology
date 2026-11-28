@@ -1,4 +1,4 @@
-# Early Alzheimer’s Detection Using Machine Learning
+# Evaluating the Effectiveness of Machine Learning Algorithms for Early Detection of Alzheimer’s Disease Through Medical Image Analysis in the Costa Rican Population in 2025
 
 Our team developed a research proposal to evaluate how machine-learning algorithms could help detect Alzheimer’s disease early from medical images in Costa Rica. We defined the research question and objectives, reviewed the literature, and designed a methodology for comparing candidate models.
 
